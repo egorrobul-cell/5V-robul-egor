@@ -7,8 +7,6 @@ forward(80)
 left(135)
 forward(200)
 right(232)
-forward(78)
+forward(73)
 up()
-goto(15,170)
-
-
+goto(18,70)
